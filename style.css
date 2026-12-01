@@ -1,0 +1,187 @@
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      header {
+        background-color: rgb(247, 249, 249);
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 35px;
+      }
+      nav .logo {
+        font-size: 20px;
+        font-weight: 700;
+        padding-right: 150px;
+        font-style: italic;
+      }
+      .logo-navlink {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      nav ul {
+        display: flex;
+        gap: 40px;
+      }
+      nav ul li {
+        text-decoration: none;
+        list-style: none;
+        font-weight: bold;
+      }
+      .section1 {
+        background-image: url("background.jpg");
+        background-color: #8fb2dd;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        text-align: start;
+        padding: 150px 80px;
+      }
+      button{
+        background-color: #917239;
+        color: white;
+        border-radius: 120px;
+        padding: 10px 30px;
+        border: none;
+      }
+
+      .section1 div {
+        padding-bottom: 20px;
+        color: rgb(255, 255, 255);
+      }
+      .main-heading {
+        font-size: 40px;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-style: italic;
+        font-weight: 700;
+        width: min(35vw);
+      }
+      .section1 .content {
+        width: min(30vw);
+        margin-bottom: 30px;
+      }
+
+      .section2{
+        background-color: rgb(230, 239, 236);
+        margin: 30px 224px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+       
+      }
+
+      .section2 .card{
+        background-color: rgb(253, 228, 203);
+        gap: 30px;
+        width: min(35vw);
+        padding: 80px 30px;
+        height: min(70vh);
+      }
+
+      .card .card-main-heading {
+        font-size: 30px;
+    color: rgb(1, 1, 1);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-bottom: 20px;
+      }
+      .card .card-content{
+        color: rgb(2, 2, 2);
+        padding-bottom: 80px;
+      }
+      
+
+      .section2 img{
+        width: min(35vw);
+        height: min(70vh);
+      }
+      .section2 .img1{
+        background-image: url("img2.jpg");
+        background-repeat: no-repeat;
+        background-size:cover;
+      }
+      .section2 .img2{
+        background-image: url("img1.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+      .section3{
+        
+        background-image: url("section3.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 150px 0px;
+        color: aliceblue;
+        gap: 30px;
+
+      }
+      .section3 .section3-mainheading{
+        font-size: 40px;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-style: italic;
+        font-weight: 700;
+        width: min(35vw);
+      }
+
+      .more-articles{
+        background-color: aliceblue;
+        color: #1d1d46;
+        font-weight: bold;
+      }
+
+      footer{
+        background-color: #fcfcfc;
+        padding: 60px 60px 0px 60px;
+      }
+
+      .cta{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 30px;
+      }
+      .cta .ctabox{
+        background-color: #fdfdf7;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+      .cta .cta-box2 ul{
+        list-style: none;
+        font-family: Georgia, "Times New Roman", Times, serif;
+
+
+      }
+
+      .citation{
+        background-color: #f7f7af;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+      }
+      .citation .media-logos{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+      }
+
+
+      
